@@ -14,7 +14,7 @@ app.include_router(vote.router)
 
 @app.get("/")
 def read_root():
-    return {"message": "Hello fastAPI!!!!!"}
+    return {"message": "Hello fastAPI, run fast from Heroku because they are charging me for your test"}
 
 
 
